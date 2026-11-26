@@ -321,8 +321,8 @@ export const home = {
       image: {
         src: "/images/home/doodle-op-koelkast.webp",
         alt: "Een uitgeprinte doodle over de aanpak hangt met een magneet op de koelkast",
-        width: 1280,
-        height: 703,
+        width: 2798,
+        height: 1536,
       },
       link: {
         label: "Plan een demo",
@@ -337,8 +337,8 @@ export const home = {
       image: {
         src: "/images/home/doodle-op-koelkast.webp",
         alt: "Een uitgeprinte doodle over de aanpak hangt met een magneet op de koelkast",
-        width: 1280,
-        height: 703,
+        width: 2798,
+        height: 1536,
       },
       quote: "Onze missie is om elke cliënt aan het roer te laten staan van hun eigen herstel.",
       link: { label: "Bekijk ons manifest", href: "/over-ons#manifest" },

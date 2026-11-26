@@ -28,7 +28,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body id="top" suppressHydrationWarning>
         <SkipLink label={site.ui.skipLink} />
         <Header site={site} />
-        <main id="main" tabIndex={-1} className="rounded-b-lg bg-bg pb-xl focus:outline-none lg:rounded-b-xl">
+        <main
+          id="main"
+          tabIndex={-1}
+          className="min-h-svh rounded-b-lg bg-bg pb-xl focus:outline-none lg:rounded-b-xl"
+        >
           {children}
         </main>
         <Footer site={site} />

@@ -91,7 +91,8 @@ export const overOns = {
         },
         {
           name: "Nadine Komduur",
-          role: "Merkstrateeg en copywriter",
+          role: "Copywriter",
+          tag: "Freelance",
           bio: "Nadine heeft een achtergrond in economische psychologie, merkstrategie en social design. Eerder werkte ze bij het sociaal ontwerpbureau Afdeling Buitengewone Zaken. Bij Doodler werkt ze mee aan waar het merk voor staat en vertaalt ze dat naar woorden. Nadine woont in Berlijn.",
           image: {
             src: "/images/over-ons/team-nadine-komduur.webp",
@@ -107,6 +108,7 @@ export const overOns = {
         {
           name: "Bram van Es",
           role: "Tech lead",
+          tag: "Freelance",
           bio: "Bram van Es is raketgeleerde en Machine Learning expert. Bij het UMC Utrecht onderzoekt hij wat AI kan doen om hartritmestoornissen te voorspellen. Als tech lead bij Doodler werkt hij aan verantwoorde implementatie. Hij droomt ervan Doodler op zijn eigen AI-model te laten draaien. Bram woont samen met zijn partner en hun kat in Castricum.",
           image: {
             src: "/images/over-ons/team-bram-van-es.webp",
@@ -122,6 +124,7 @@ export const overOns = {
         {
           name: "Joshua Green",
           role: "Designer",
+          tag: "Freelance",
           bio: "Joshua Green doet een PhD over de ethische aspecten van AI aan de University of the Arts London.",
           image: {
             src: "/images/over-ons/team-joshua-green.webp",
@@ -148,7 +151,8 @@ export const overOns = {
       id: "raad-van-advies",
       eyebrow: "Raad van advies",
       heading: "Experts die *met ons meedenken*",
-      columns: 2,
+      columns: 4,
+      space: "bottom",
       people: [
         {
           name: "Siep Kosse",

@@ -17,18 +17,18 @@ import { headingLevel, type SectionProps } from "./types";
 export function PeopleSection({ section, context }: SectionProps<"people">) {
   const level = headingLevel(context);
   const people = section.people.filter((person) => !person.hidden);
-  const cols = Math.min(people.length, section.columns) as 2 | 3 | 4;
+  const cols = section.columns;
   const sizes =
     cols === 2
       ? "(min-width: 768px) 560px, 100vw"
       : "(min-width: 1024px) 380px, (min-width: 768px) 50vw, 100vw";
   return (
-    <Section id={section.id} space={section.columns === 2 ? "bottom" : "default"}>
+    <Section id={section.id} space={section.space ?? "default"}>
       <Container>
         <Reveal>
           <SectionHeader level={level} eyebrow={section.eyebrow} heading={section.heading} />
         </Reveal>
-        <Grid as="ul" cols={cols === 4 ? 4 : cols} gap="md">
+        <Grid as="ul" cols={cols} gap="md">
           {people.map((person) => (
             <Reveal key={person.name} as="li" stretch>
               <Card as="article" pad="none" gap="none" radius="md" shadow="soft" clip fill>
@@ -53,7 +53,12 @@ export function PeopleSection({ section, context }: SectionProps<"people">) {
                       </Link>
                     </span>
                   </div>
-                  <Text as="span" size="fine" tone="muted" text={person.role} />
+                  <Text
+                    as="span"
+                    size="fine"
+                    tone="muted"
+                    text={person.tag ? `${person.role} · ${person.tag}` : person.role}
+                  />
                   <div
                     className={`mt-xs font-display text-text-muted ${cols === 2 ? "text-ui" : "text-small"}`}
                   >

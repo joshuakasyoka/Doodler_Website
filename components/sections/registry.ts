@@ -1,6 +1,7 @@
 import type { SectionType } from "@/lib/content";
 import { BackToTopSection } from "./back-to-top";
 import { CalloutSection } from "./callout";
+import { ContactSection } from "./contact";
 import { CtaPanelSection } from "./cta-panel";
 import { FactsSection } from "./facts";
 import { FaqSection } from "./faq";
@@ -63,4 +64,5 @@ export const registry: { [T in SectionType]: SectionComponent<T> } = {
   people: PeopleSection,
   pricing: PricingSection,
   trial: TrialSection,
+  contact: ContactSection,
 };

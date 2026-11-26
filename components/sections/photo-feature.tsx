@@ -20,7 +20,12 @@ export function PhotoFeatureSection({ section, context }: SectionProps<"photo-fe
         </div>
         <div className="mt-2xl">
           <Reveal>
-            <Button href={section.link.href} icon={section.link.icon} label={section.link.label} variant="primary" />
+            <Button
+              href={section.link.href}
+              icon={section.link.icon}
+              label={section.link.label}
+              variant="primary"
+            />
           </Reveal>
         </div>
       </Container>

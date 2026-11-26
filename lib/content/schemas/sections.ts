@@ -194,7 +194,7 @@ export const faq = section("faq", {
 
 export const pageIntro = section("page-intro", {
   /** The drawing the pencil makes above the title (lib/signs.ts). */
-  sign: z.enum(["shield", "research", "manifest"]),
+  sign: z.enum(["shield", "research", "manifest", "envelope"]),
   eyebrow: text,
   heading: markup,
   byline: markup.optional(),
@@ -303,11 +303,15 @@ export const people = section("people", {
   eyebrow: text,
   heading: markup,
   columns: z.union([z.literal(2), z.literal(4)]),
+  /** "bottom": no space above, for a list that follows straight on from another */
+  space: z.enum(["default", "bottom"]).optional(),
   people: z
     .array(
       z.object({
         name: text,
         role: text,
+        /** Added after the role with a dot, e.g. "Tech lead · Freelance". */
+        tag: text.optional(),
         bio: markup,
         image,
         /** Side profile shown on hover. */
@@ -355,6 +359,14 @@ export const trial = section("trial", {
   }),
 });
 
+/* ---------- Contact ---------- */
+
+export const contact = section("contact", {
+  email: z.string().trim().email(),
+  /** One line each: street, postcode and city. */
+  address: z.array(text).min(1),
+});
+
 /* ---------- The union ---------- */
 
 export const sectionSchema = z.discriminatedUnion("type", [
@@ -386,6 +398,7 @@ export const sectionSchema = z.discriminatedUnion("type", [
   people,
   pricing,
   trial,
+  contact,
 ]);
 
 export type Section = z.output<typeof sectionSchema>;

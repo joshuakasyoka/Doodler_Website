@@ -13,6 +13,7 @@ import { prijzen } from "./pages/prijzen";
 import { onderzoek } from "./pages/onderzoek";
 import { overOns } from "./pages/over-ons";
 import { gratisProberen } from "./pages/gratis-proberen";
+import { contact } from "./pages/contact";
 
 /** Pages, keyed by the file they live in (used in error messages). */
 export const pages = {
@@ -23,4 +24,5 @@ export const pages = {
   "content/pages/onderzoek.ts": onderzoek,
   "content/pages/over-ons.ts": overOns,
   "content/pages/gratis-proberen.ts": gratisProberen,
+  "content/pages/contact.ts": contact,
 };

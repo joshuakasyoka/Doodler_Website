@@ -17,6 +17,7 @@ export const site = {
       { label: "Prijzen", href: "/prijzen" },
       { label: "Onderzoek", href: "/onderzoek" },
       { label: "Over ons", href: "/over-ons" },
+      { label: "Contact", href: "/contact" },
     ],
     actions: [
       {
@@ -31,11 +32,13 @@ export const site = {
   footer: {
     wordmarkLabel: "Doodler",
     navLabel: "Footer",
-    // hallo@doodler.app and LinkedIn are taken out of the footer for now
+    // LinkedIn is taken out of the footer for now
     links: [
+      { label: "hallo@doodler.app", href: "mailto:hallo@doodler.app" },
       { label: "Veiligheid", href: "/veiligheid" },
+      { label: "Contact", href: "/contact" },
       { label: "Privacy", href: "#" }, // TODO(link): no privacy page yet
-      { label: "Voorwaarden", href: "#" }, // TODO(link): no terms page yet
+      { label: "Voorwaarden", href: "https://form.typeform.com/to/Nd4W1Pwj" },
       { label: "Inloggen", href: "https://start.doodler.app" },
     ],
     legal: "Doodler is een product van Het Verbond B.V., Amsterdam, KvK 92846963.",

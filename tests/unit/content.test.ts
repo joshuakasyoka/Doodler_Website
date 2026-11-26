@@ -12,6 +12,7 @@ describe("content", () => {
       "/onderzoek",
       "/over-ons",
       "/gratis-proberen",
+      "/contact",
     ]);
   });
 
@@ -25,9 +26,7 @@ describe("content", () => {
   it("adds blur placeholders and keeps image sizes honest", async () => {
     const home = await getPage("/");
     const banner = home?.sections.find((s) => s.type === "media-banner");
-    expect(banner?.type === "media-banner" && banner.image?.blurDataURL).toMatch(
-      /^data:image\/webp;base64,/,
-    );
+    expect(banner?.type === "media-banner" && banner.image?.blurDataURL).toMatch(/^data:image\/webp;base64,/);
   });
 
   it("starts every page with a section that can own the h1", () => {
