@@ -25,6 +25,7 @@ export function PricingSection({ section, context }: SectionProps<"pricing">) {
               eyebrow={section.eyebrow}
               heading={section.heading}
               lead={section.lead}
+              size="manifest"
             />
           </Reveal>
         </div>

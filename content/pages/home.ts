@@ -6,6 +6,8 @@ const deco = (img: { src: string; width: number; height: number }) => ({ ...img,
 
 export const home = {
   path: "/",
+  // the home page keeps its headings and other bold copy bold
+  weight: "bold",
   title: "Doodler | Doodles voor de zorg",
   description:
     "Doodler maakt vliegensvlug praatplaten van je zorggesprekken. Samen aanpassen en mee naar huis. Gemaakt met behandelaren en cliënten in de ggz.",

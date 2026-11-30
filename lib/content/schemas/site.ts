@@ -49,6 +49,8 @@ export const pageSchema = z.object({
   ogImage: image.optional(),
   /** How *emphasised* words in headings look on this page: italic (default) or upright. */
   emphasis: z.enum(["italic", "upright"]).default("italic"),
+  /** Weight of bold copy on this page: light sets it in the regular weight (default), bold keeps it bold (the home page). */
+  weight: z.enum(["light", "bold"]).default("light"),
   sections: z.array(sectionSchema).min(1),
 });
 

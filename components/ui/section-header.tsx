@@ -12,7 +12,7 @@ type SectionHeaderProps = VariantProps<typeof header> & {
   heading: string;
   eyebrow?: string;
   lead?: string;
-  size?: "display" | "title";
+  size?: "display" | "title" | "manifest";
 };
 
 /** The eyebrow, heading and lead that open a section. */

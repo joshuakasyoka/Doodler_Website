@@ -24,6 +24,7 @@ export default async function HomePage() {
         readLess: getSite().ui.readLess,
       }}
       emphasis={page.emphasis}
+      weight={page.weight}
     />
   );
 }

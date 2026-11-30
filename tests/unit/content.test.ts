@@ -30,7 +30,7 @@ describe("content", () => {
   });
 
   it("starts every page with a section that can own the h1", () => {
-    const owners = new Set(["hero", "page-intro", "product-tour", "pricing", "trial"]);
+    const owners = new Set(["hero", "page-intro", "product-tour", "pricing", "trial", "letter"]);
     for (const page of getPages()) {
       const first = page.sections.find((s) => !s.hidden);
       expect(owners.has(first?.type ?? ""), page.path).toBe(true);

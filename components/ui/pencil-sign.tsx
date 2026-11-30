@@ -37,6 +37,7 @@ export function PencilSign({ name }: { name: SignName }) {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       lines.forEach((_, i) => ink(i, lens[i]!));
       if (pen) pen.style.opacity = "0";
+      root.setAttribute("data-done", "");
       return;
     }
 
@@ -89,7 +90,10 @@ export function PencilSign({ name }: { name: SignName }) {
         const e = ease(k);
         moveTo(finish.x + RISE * e, finish.y - RISE * e);
         if (pen) pen.style.opacity = `${1 - e}`;
-        if (k === 1) return;
+        if (k === 1) {
+          root.setAttribute("data-done", "");
+          return;
+        }
       }
       raf = requestAnimationFrame(frame);
     };

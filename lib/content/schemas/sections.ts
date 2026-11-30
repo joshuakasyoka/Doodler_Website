@@ -359,6 +359,48 @@ export const trial = section("trial", {
   }),
 });
 
+/* ---------- Over ons: the founder's letter ---------- */
+
+export const letter = section("letter", {
+  /** The drawing the pencil makes above the title (lib/signs.ts). */
+  sign: z.enum(["shield", "research", "manifest", "envelope"]).optional(),
+  eyebrow: text.optional(),
+  /** The letter's title, large above a thin rule. */
+  title: markup,
+  /** Drawn line from the title down to the letter. */
+  thread: thread.optional(),
+  /**
+   * The rule under the title. line: a thin grey line (default). drawn: the
+   * pencil draws it after the sign, and the letter fades in once it is done.
+   */
+  rule: z.enum(["line", "drawn"]).default("line"),
+  /** Set in italics under the rule, e.g. who the letter is from. */
+  standfirst: markup.optional(),
+  /** Shown above the writer's name in the column beside the letter, e.g. "Geschreven door". */
+  writtenBy: text.optional(),
+  /** The letter, in order: a paragraph, or a quote set apart as a call-out. */
+  blocks: z
+    .array(
+      z.union([
+        /** bold: set the paragraph in bold, e.g. the opening line. */
+        z.object({ paragraph: markup, bold: z.boolean().optional() }),
+        z.object({ quote: markup }),
+        /** A thin rule across the text column. */
+        z.object({ divider: z.literal(true) }),
+      ]),
+    )
+    .min(1),
+  /** The line before the signature, e.g. "Hartelijke groet,". */
+  closing: markup.optional(),
+  signature: z.object({
+    name: text,
+    role: text,
+    /** Makes the name a link, e.g. "mailto:mayra@doodler.app". */
+    href: href.optional(),
+    image: image.optional(),
+  }),
+});
+
 /* ---------- Contact ---------- */
 
 export const contact = section("contact", {
@@ -399,6 +441,7 @@ export const sectionSchema = z.discriminatedUnion("type", [
   pricing,
   trial,
   contact,
+  letter,
 ]);
 
 export type Section = z.output<typeof sectionSchema>;

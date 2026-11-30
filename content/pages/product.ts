@@ -9,8 +9,6 @@ const tile = (img: { src: string; width: number; height: number }, caption: stri
 
 export const product = {
   path: "/product",
-  // headings on this page keep their accent words upright, as on the original
-  emphasis: "upright",
   title: "Zo werkt Doodler | Doodles voor de zorg",
   description:
     "Van verslag, transcriptie of steekwoorden naar een praatplaat. Voor, tijdens of na een gesprek.",

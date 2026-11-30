@@ -136,6 +136,25 @@
   body:has(.intro-words) .site-header {
     animation: drop-in 0.8s var(--ease-rise) 0.2s both;
   }
+  /* the founder's letter appears once the pencil has drawn the rule above it:
+     DrawnRule marks itself data-written when the line is finished; the long
+     delay is only a fallback in case that never happens */
+  .after-rule {
+    animation: letter-in 2.4s cubic-bezier(0.25, 0.1, 0.25, 1) 6s both;
+  }
+  /* a second keyframes name, so the fade starts afresh instead of jumping to
+     where the delayed fallback would already be */
+  [data-written] ~ .after-rule {
+    animation: letter-in-now 2.4s cubic-bezier(0.25, 0.1, 0.25, 1) 0.2s both;
+  }
+  /* with the plain grey rule: the letter appears once the pencil sign above
+     the title is finished (PencilSign marks itself data-done) */
+  .after-sign {
+    animation: letter-in 2.4s cubic-bezier(0.25, 0.1, 0.25, 1) 7s both;
+  }
+  section:has([data-done]) .after-sign {
+    animation: letter-in-now 2.4s cubic-bezier(0.25, 0.1, 0.25, 1) 0.2s both;
+  }
 }
 
 @keyframes mask-rise {
@@ -159,6 +178,18 @@
   from {
     opacity: 0;
     transform: translateY(3.75rem);
+  }
+}
+@keyframes letter-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+}
+@keyframes letter-in-now {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
   }
 }
 @keyframes drop-in {
@@ -392,6 +423,10 @@
 /* pages that set emphasis: "upright" keep their accent words upright */
 [data-emphasis="upright"] em {
   font-style: normal;
+}
+/* every page but home sets bold copy (headings, names, prices) in the regular weight */
+[data-weight="light"] :is(.font-medium, .font-semibold, .font-bold, strong, b) {
+  font-weight: 400;
 }
 
 /* ==========================================================

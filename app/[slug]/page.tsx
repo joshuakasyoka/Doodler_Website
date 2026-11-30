@@ -33,6 +33,7 @@ export default async function ContentPage({ params }: PageProps<"/[slug]">) {
         readLess: getSite().ui.readLess,
       }}
       emphasis={page.emphasis}
+      weight={page.weight}
     />
   );
 }

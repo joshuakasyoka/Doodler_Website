@@ -26,5 +26,6 @@ export { Reveal } from "./reveal";
 export { Wheel } from "./wheel";
 export { CardCarousel } from "./card-carousel";
 export { PencilSign } from "./pencil-sign";
+export { DrawnRule } from "./drawn-rule";
 export { ReadMore } from "./read-more";
 export { Logo } from "./logo";

@@ -8,6 +8,7 @@ import { FaqSection } from "./faq";
 import { FlowStepsSection } from "./flow-steps";
 import { HeroSection } from "./hero";
 import { IntegrationsSection } from "./integrations";
+import { LetterSection } from "./letter";
 import { LogoStripSection } from "./logo-strip";
 import { ManifestPathSection } from "./manifest-path";
 import { MediaBannerSection } from "./media-banner";
@@ -65,4 +66,5 @@ export const registry: { [T in SectionType]: SectionComponent<T> } = {
   pricing: PricingSection,
   trial: TrialSection,
   contact: ContactSection,
+  letter: LetterSection,
 };

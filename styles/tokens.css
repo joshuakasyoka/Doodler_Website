@@ -88,6 +88,8 @@
   --text-step--line-height: 1.06;
   --text-step--letter-spacing: -0.035em;
   --text-manifest-lead: clamp(1.0625rem, 1.4vw, 1.25rem); /* 20px */
+  --text-letter: clamp(1rem, 1.25vw, 1.125rem); /* 18px: the founder's letter */
+  --text-letter--line-height: 1.6;
   --text-manifest-lead--line-height: 1.55;
   --text-stat-xl: clamp(3rem, 5vw, 4.5rem); /* 72px finding figures */
   --text-stat-xl--line-height: 1;

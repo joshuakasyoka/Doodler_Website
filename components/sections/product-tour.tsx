@@ -6,7 +6,13 @@ export function ProductTourSection({ section, context }: SectionProps<"product-t
     <Section id={section.id} space="tour">
       <Container align="center">
         <Reveal>
-          <Heading level={headingLevel(context)} align="center" measure="short" text={section.heading} />
+          <Heading
+            level={headingLevel(context)}
+            size="manifest"
+            align="center"
+            measure="short"
+            text={section.heading}
+          />
         </Reveal>
         <div className="mt-md">
           <Reveal>

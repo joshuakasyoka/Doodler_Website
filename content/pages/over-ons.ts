@@ -16,23 +16,64 @@ export const overOns = {
   description:
     "Een klein team uit social design, onderzoek en AI, met adviseurs uit zorg, wetenschap en techniek. Lees het manifest van oprichter Mayra Kapteijn.",
   sections: [
+    // the old title block; the letter below now has its own title
     {
       type: "page-intro",
-      id: "manifest",
+      hidden: true,
       sign: "manifest",
       eyebrow: "Manifest",
       heading: "Iedereen regie over hun *eigen gezondheid*",
-      byline: "Mayra Kapteijn, oprichter Doodler",
-      thread: "thread-long",
+      byline: "Een brief van Mayra Kapteijn, oprichter Doodler",
+      thread: "thread",
     },
+    {
+      type: "letter",
+      id: "manifest",
+      sign: "manifest",
+      eyebrow: "Manifest",
+      title:
+        "Wat als we zorg organiseren om de cliënten heen in plaats van dat cliënten hun weg in de zorg moeten vinden?",
+      writtenBy: "Geschreven door",
+      blocks: [
+        {
+          paragraph:
+            "Na 10 jaar ontwerpend onderzoek in de wereld van zorg en welzijn kreeg ik een heel simpel idee: wat gebeurt er wanneer cliënt en behandelaar elkaar beter gaan verstaan?",
+        },
+        {
+          paragraph:
+            "In een wereld waarin AI nieuwe manieren van werken mogelijk maakt, vind ik dat we heel goed moeten nadenken over het werk dat mensen, en het werk dat robots zouden moeten doen. Wat ik in mijn 10 jaar als social designer heb geleerd is dat behandelaren én cliënten vooral het contact heel erg belangrijk vinden. Dáár zit het grootste potentieel tot herstel, laat veel onderzoek zien. Dat contact ontstaat op dit moment vooral ondanks de technologie, in plaats van dankzij technologie. Mijn visie is om technologie te ontwikkelen die menselijk contact niet vervangt, maar vooral ondersteunt. Ik wil de mensen in de zorg superkrachten geven. Superkrachten om hun werk nog beter te doen. Om zo met harde technologie, zachtere zorg mogelijk te maken. Want in dat zachte, het contact, het begrip, dáár zit het potentieel om mensen te motiveren, aan gezondheidsvaardigheden te werken, en onderliggende factoren aan te pakken.",
+        },
+        {
+          paragraph:
+            "Ik denk dat zorg niet een “product” is op een markt, die altijd hetzelfde is, onafhankelijk van de ontvanger. Ik zie zorg als een interactie tussen twee personen en het netwerk daaromheen. En het zorgpotentieel wordt enorm vergroot wanneer die twee personen in die relatie tot hun recht komen.",
+        },
+        {
+          quote:
+            "“Het zorgpotentieel wordt enorm vergroot wanneer die twee personen in die relatie tot hun recht komen.”",
+        },
+        {
+          paragraph:
+            "Doodler blijft dus doorontwikkelen als platform voor betere samenwerking in de zorg. We gaan het voor iedereen mogelijk maken om de zorgwereld te begrijpen, en het eigen te maken.",
+        },
+      ],
+      closing: "Hartelijke groet,", // TODO(copy): new string, the original manifest had no sign-off
+      signature: {
+        name: "Mayra Kapteijn",
+        role: "Oprichter Doodler",
+        href: "mailto:mayra@doodler.app",
+      },
+    },
+    // The manifest as it was, with photos: hidden since the letter above replaced it.
     {
       // the opening paragraph, under the line that leads down from the title
       type: "statement",
       id: "inleiding",
+      hidden: true,
       lead: "In een wereld waarin AI nieuwe manieren van werken mogelijk maakt, moeten we goed nadenken over het werk dat mensen, en het werk dat robots zouden moeten doen. Als social designer heb ik in misschien wel honderd interviews door de jaren heen geleerd wat belangrijk is: regie en relatie. Dáár zit het grootste potentieel tot herstel, laat veel onderzoek zien. Maar er is weinig technologie die die dingen nu gemakkelijker maakt, en dus cliënten helpt de regie te voeren in dat contact met de zorg.",
     },
     {
       type: "manifest-path",
+      hidden: true,
       steps: [
         {
           thread: "thread-long-alt",
@@ -61,12 +102,13 @@ export const overOns = {
     },
     {
       type: "statement",
+      hidden: true,
       variant: "statement",
       thread: "thread-alt",
       image: manifestPhoto("manifest-praatplaten-op-tafel"),
       text: "“Ik denk dat zorg niet een ‘product’ is op een markt, die altijd hetzelfde is, onafhankelijk van de ontvanger. Ik zie zorg als een interactie tussen meerdere personen.”",
     },
-    { type: "thread", thread: "thread" },
+    { type: "thread", thread: "thread", hidden: true }, // the line down from the letter to the team
     {
       type: "people",
       id: "team",
