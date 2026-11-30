@@ -41,6 +41,12 @@ export function PencilSign({ name }: { name: SignName }) {
       return;
     }
 
+    // whatever waits for the sign (the founder's letter) shows at once if the
+    // reader scrolls, or the page opens already scrolled down
+    const done = () => root.setAttribute("data-done", "");
+    if (window.scrollY > 0) done();
+    window.addEventListener("scroll", done, { once: true, passive: true });
+
     const WRITE = sign.write;
     const LIFT = 260;
     const AWAY = 700;
@@ -98,7 +104,10 @@ export function PencilSign({ name }: { name: SignName }) {
       raf = requestAnimationFrame(frame);
     };
     raf = requestAnimationFrame(frame);
-    return () => cancelAnimationFrame(raf);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener("scroll", done);
+    };
   }, [sign]);
 
   return (

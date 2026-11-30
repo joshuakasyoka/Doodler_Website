@@ -57,6 +57,12 @@ export function DrawnRule() {
     if (!root || !line || !tip) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     if (root.dataset.drawn) return; // drawn once; a resize only reshapes it
+    // the letter below shows at once if the reader scrolls, or the page opens scrolled down
+    const written = () => {
+      root.dataset.written = "";
+    };
+    if (window.scrollY > 0) written();
+    window.addEventListener("scroll", written, { once: true, passive: true });
     // the line is reshaped once its width is measured, so its length is read each frame
     const hide = () => {
       const len = line.getTotalLength();
@@ -102,6 +108,7 @@ export function DrawnRule() {
     raf = requestAnimationFrame(frame);
     return () => {
       cancelAnimationFrame(raf);
+      window.removeEventListener("scroll", written);
       line.style.strokeDasharray = "";
       line.style.strokeDashoffset = "";
       tip.style.opacity = "0";
