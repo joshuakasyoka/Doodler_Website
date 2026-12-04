@@ -30,36 +30,36 @@ export const overOns = {
       type: "letter",
       id: "manifest",
       sign: "manifest",
-      eyebrow: "Manifest",
-      title:
-        "Wat als we zorg organiseren om de cliënten heen in plaats van dat cliënten hun weg in de zorg moeten vinden?",
+      eyebrow: "Waarom we Doodler zijn begonnen",
+      title: "Iedereen regie over hun *eigen gezondheid*",
       writtenBy: "Geschreven door",
       blocks: [
         {
           paragraph:
-            "Na 10 jaar ontwerpend onderzoek in de wereld van zorg en welzijn kreeg ik een heel simpel idee: wat gebeurt er wanneer cliënt en behandelaar elkaar beter gaan verstaan?",
+            "In een wereld waarin AI nieuwe manieren van werken mogelijk maakt, moeten we goed nadenken over het werk dat mensen, en het werk dat robots zouden moeten doen. Als social designer heb ik in misschien wel honderd interviews door de jaren heen geleerd wat belangrijk is: regie en relatie. Dáár zit het grootste potentieel tot herstel, laat veel onderzoek zien. Maar er is weinig technologie die die dingen nu gemakkelijker maakt, en dus cliënten helpt de regie te voeren in dat contact met de zorg.",
+        },
+        { quote: "“Het zorgpotentieel wordt enorm vergroot wanneer cliënt de regie kan voeren”" },
+        {
+          paragraph:
+            "Na 10 jaar ontwerpend onderzoek in de wereld van zorg en welzijn kreeg ik een heel simpel idee: wat gebeurt er wanneer cliënt, behandelaar en het netwerk als één team gaan samenwerken?",
         },
         {
           paragraph:
-            "In een wereld waarin AI nieuwe manieren van werken mogelijk maakt, vind ik dat we heel goed moeten nadenken over het werk dat mensen, en het werk dat robots zouden moeten doen. Wat ik in mijn 10 jaar als social designer heb geleerd is dat behandelaren én cliënten vooral het contact heel erg belangrijk vinden. Dáár zit het grootste potentieel tot herstel, laat veel onderzoek zien. Dat contact ontstaat op dit moment vooral ondanks de technologie, in plaats van dankzij technologie. Mijn visie is om technologie te ontwikkelen die menselijk contact niet vervangt, maar vooral ondersteunt. Ik wil de mensen in de zorg superkrachten geven. Superkrachten om hun werk nog beter te doen. Om zo met harde technologie, zachtere zorg mogelijk te maken. Want in dat zachte, het contact, het begrip, dáár zit het potentieel om mensen te motiveren, aan gezondheidsvaardigheden te werken, en onderliggende factoren aan te pakken.",
+            "Mijn visie is om technologie te ontwikkelen die menselijk contact niet vervangt, maar vooral gemakkelijker maakt. Om zo met harde technologie, zachtere zorg mogelijk te maken. Want in dat zachte, het contact, het begrip, dáár zit het potentieel om mensen te motiveren, aan gezondheidsvaardigheden te werken, en onderliggende factoren aan te pakken.",
         },
+        { quote: "“Met Doodler willen we cliënten, hun netwerk, en behandelaren supercommunicators maken.”" },
         {
           paragraph:
-            "Ik denk dat zorg niet een “product” is op een markt, die altijd hetzelfde is, onafhankelijk van de ontvanger. Ik zie zorg als een interactie tussen twee personen en het netwerk daaromheen. En het zorgpotentieel wordt enorm vergroot wanneer die twee personen in die relatie tot hun recht komen.",
+            "Doodler blijft zich doorontwikkelen als platform voor meer regie en betere samenwerking in de zorg. Vandaag de dag werken we met meer dan 50 behandelaren in de zorg. Volgend jaar zijn dat er hopelijk meer dan duizend. We gaan het voor iedereen mogelijk maken om hun gezondheid te begrijpen, en het eigen te maken.",
         },
         {
           quote:
-            "“Het zorgpotentieel wordt enorm vergroot wanneer die twee personen in die relatie tot hun recht komen.”",
-        },
-        {
-          paragraph:
-            "Doodler blijft dus doorontwikkelen als platform voor betere samenwerking in de zorg. We gaan het voor iedereen mogelijk maken om de zorgwereld te begrijpen, en het eigen te maken.",
+            "“Ik denk dat zorg niet een ‘product’ is op een markt, die altijd hetzelfde is, onafhankelijk van de ontvanger. Ik zie zorg als een interactie tussen meerdere personen.”",
         },
       ],
-      closing: "Hartelijke groet,", // TODO(copy): new string, the original manifest had no sign-off
       signature: {
         name: "Mayra Kapteijn",
-        role: "Oprichter Doodler",
+        role: "Founder Doodler",
         href: "mailto:mayra@doodler.app",
       },
     },
@@ -134,7 +134,6 @@ export const overOns = {
         {
           name: "Nadine Komduur",
           role: "Copywriter",
-          tag: "Freelance",
           bio: "Nadine heeft een achtergrond in economische psychologie, merkstrategie en social design. Eerder werkte ze bij het sociaal ontwerpbureau Afdeling Buitengewone Zaken. Bij Doodler werkt ze mee aan waar het merk voor staat en vertaalt ze dat naar woorden. Nadine woont in Berlijn.",
           image: {
             src: "/images/over-ons/team-nadine-komduur.webp",
@@ -150,7 +149,6 @@ export const overOns = {
         {
           name: "Bram van Es",
           role: "Tech lead",
-          tag: "Freelance",
           bio: "Bram van Es is raketgeleerde en Machine Learning expert. Bij het UMC Utrecht onderzoekt hij wat AI kan doen om hartritmestoornissen te voorspellen. Als tech lead bij Doodler werkt hij aan verantwoorde implementatie. Hij droomt ervan Doodler op zijn eigen AI-model te laten draaien. Bram woont samen met zijn partner en hun kat in Castricum.",
           image: {
             src: "/images/over-ons/team-bram-van-es.webp",
@@ -165,8 +163,8 @@ export const overOns = {
         },
         {
           name: "Joshua Green",
+          hidden: true,
           role: "Designer",
-          tag: "Freelance",
           bio: "Joshua Green doet een PhD over de ethische aspecten van AI aan de University of the Arts London.",
           image: {
             src: "/images/over-ons/team-joshua-green.webp",
@@ -184,6 +182,21 @@ export const overOns = {
           linkedin: {
             href: "https://www.linkedin.com/in/josh-green-5829641b5/",
             label: "Joshua Green op LinkedIn",
+          },
+        },
+        {
+          name: "Jaap Petraeus",
+          role: "Security Officer",
+          bio: "Jaap Petraeus was hoofd Duurzaamheid bij Friesland Campina en weet daardoor alles van kwaliteitsmanagement en governance. Jaap heeft Doodler door de ISO 27001 en NEN 7510 auditering geloodst, en blijft betrokken voor privacy en security vraagstukken.",
+          image: {
+            src: "/images/over-ons/team-jaap-petraeus.webp",
+            alt: "Portret van Jaap Petraeus",
+            width: 800,
+            height: 800,
+          },
+          linkedin: {
+            href: "https://www.linkedin.com/in/jaap-petraeus-0295146/",
+            label: "Jaap Petraeus op LinkedIn",
           },
         },
       ],

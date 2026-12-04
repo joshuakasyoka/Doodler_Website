@@ -43,22 +43,19 @@ export function PeopleSection({ section, context }: SectionProps<"people">) {
                   <div className="flex items-center justify-between gap-sm">
                     <Heading level={level === 1 ? 2 : 3} size="ui" text={person.name} />
                     <span className="grid size-plus place-items-center text-text-muted">
-                      <Link
-                        href={person.linkedin.href}
-                        icon="linkedin"
-                        label={person.linkedin.label}
-                        variant="plain"
-                      >
-                        {null}
-                      </Link>
+                      {person.linkedin && (
+                        <Link
+                          href={person.linkedin.href}
+                          icon="linkedin"
+                          label={person.linkedin.label}
+                          variant="plain"
+                        >
+                          {null}
+                        </Link>
+                      )}
                     </span>
                   </div>
-                  <Text
-                    as="span"
-                    size="fine"
-                    tone="muted"
-                    text={person.tag ? `${person.role} · ${person.tag}` : person.role}
-                  />
+                  <Text as="span" size="fine" tone="muted" text={person.role} />
                   <div
                     className={`mt-xs font-display text-text-muted ${cols === 2 ? "text-ui" : "text-small"}`}
                   >

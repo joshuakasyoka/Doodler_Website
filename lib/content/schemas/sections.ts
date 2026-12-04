@@ -310,13 +310,11 @@ export const people = section("people", {
       z.object({
         name: text,
         role: text,
-        /** Added after the role with a dot, e.g. "Tech lead · Freelance". */
-        tag: text.optional(),
         bio: markup,
         image,
         /** Side profile shown on hover. */
         sideImage: image.optional(),
-        linkedin: z.object({ href, label: text }),
+        linkedin: z.object({ href, label: text }).optional(),
         hidden: z.boolean().optional(),
       }),
     )
@@ -390,7 +388,7 @@ export const letter = section("letter", {
       ]),
     )
     .min(1),
-  /** The line before the signature, e.g. "Hartelijke groet,". */
+  /** The line before the signature, e.g. "Hartelijke groet,". Without it the letter has no sign-off. */
   closing: markup.optional(),
   signature: z.object({
     name: text,

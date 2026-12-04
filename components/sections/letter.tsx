@@ -80,22 +80,24 @@ export function LetterSection({ section, context }: SectionProps<"letter">) {
                   <RichText value={section.closing} />
                 </p>
               )}
-              <div className="flex items-center gap-md">
-                {signature.image && (
-                  <div className="size-16 shrink-0 overflow-hidden rounded-full">
-                    <Image
-                      image={signature.image}
-                      sizes="64px"
-                      quality="portrait"
-                      photosHidden={context.photosHidden}
-                    />
+              {section.closing && (
+                <div className="flex items-center gap-md">
+                  {signature.image && (
+                    <div className="size-16 shrink-0 overflow-hidden rounded-full">
+                      <Image
+                        image={signature.image}
+                        sizes="64px"
+                        quality="portrait"
+                        photosHidden={context.photosHidden}
+                      />
+                    </div>
+                  )}
+                  <div className="flex flex-col">
+                    <span className="font-display text-ui font-medium">{name}</span>
+                    <span className="font-body text-fine text-text-muted">{signature.role}</span>
                   </div>
-                )}
-                <div className="flex flex-col">
-                  <span className="font-display text-ui font-medium">{name}</span>
-                  <span className="font-body text-fine text-text-muted">{signature.role}</span>
                 </div>
-              </div>
+              )}
             </div>
           </div>
         </div>
